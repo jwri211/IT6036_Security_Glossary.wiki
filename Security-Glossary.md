@@ -8,4 +8,7 @@ Dwain Matthew Aiolupotea,
 John Wright
 
 
+### Definitions:
+//fill in based on structure in Dwain's teams post.
+
 
