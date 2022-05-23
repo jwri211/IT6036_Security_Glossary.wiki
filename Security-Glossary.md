@@ -43,7 +43,7 @@ In technical terms vulnerability is the susceptibility of a system to attack. Th
 Threat:
 A threat can be defined as any event or circumstance that has the potential to negatively affect your organization. This can include organizational assets, individuals, or other organizations. This can be through unauthorized access, destruction of any data/systems, disclosure, and modification of information.  Proper security needs to be enforced on your systems and data to ensure no threats can occur. It is important to know that threats can come from trusted users and from unknown sources. 
 
-## Brayden's Definitions
+### Brayden's Definitions
 
 **1) Accountability** (Security Aim)
 
