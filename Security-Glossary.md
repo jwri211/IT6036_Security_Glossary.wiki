@@ -7,10 +7,12 @@ Leone Krauze,
 Dwain Matthew Aiolupotea, 
 John Wright
 
+***
+***
 
-### Definitions:
-//fill in based on structure in Dwain's teams post.
 
+
+### Leone's Definitions:
 
 Definitions from categories:
 
@@ -42,6 +44,10 @@ In technical terms vulnerability is the susceptibility of a system to attack. Th
 
 Threat:
 A threat can be defined as any event or circumstance that has the potential to negatively affect your organization. This can include organizational assets, individuals, or other organizations. This can be through unauthorized access, destruction of any data/systems, disclosure, and modification of information.  Proper security needs to be enforced on your systems and data to ensure no threats can occur. It is important to know that threats can come from trusted users and from unknown sources. 
+
+
+***
+
 
 ### Brayden's Definitions
 
@@ -75,6 +81,10 @@ A system that reveals certain information about a failure can potentially provid
 
 When developing security controls for an application or system, care should be taken to avoid the use of very sophisticated architecture. Having mechanisms that are very complex can increase the risk of errors, which in turn can create more potential vulnerabilities for the system.
 
+
+***
+
+
 ### Dwain Aiolupotea's Security definitions
 
 **1. General security terms:**
@@ -106,3 +116,33 @@ Authentication is to verify the identity of a user or system and if they cannot 
 
 **Authorization mechanism**
 A security mechanism used to control user access levels to a protected systems resources, like files, services, data and application features. While the user is authorized, a system will confirm an authenticated user’s access and will either refuse or allow access to the protected resource.
+
+
+***
+
+
+### John's Definitions:
+
+**Don't Trust Services:** (Security Principle)
+
+This principle means that you do not give trust to third party services. These are outside your control, and the quality, motivations, values and practices are unknown. Data that is handled by third party software should be checked for validity, and access of those apps to your system should be as limited as possible.
+
+**Separation of Duties:** (Security Principle)
+
+By compartmentalizing different areas of security vulnerability, a failure in one area does not mean any others are compromised. Instead of one group being responsible for everything, separate groups overseeing security in different parts of an app adds extra layers of protection
+
+**Avoid Security by Obscurity:** (Security Principle)
+
+Obscurity is the idea that a threat actor would not know how to access your application because the way to do so is hidden away somehow. It is a way to avoid low threat security issues but is not a reliable security principle.
+
+**Error Handling:** (Security Mechanism)
+
+Errors in an application should be expected and handled in a manner that does not compromise any data security. When an error does happen, the code should not show any private information, or disclose anything that may expose a vulnerability.
+
+**Encryption:** (Security Mechanism)
+
+This is the technique of changing data temporarily into a format that cannot be read by an outside party. Decryption is the method of turning encrypted data back into its original state. Encryption is a powerful tool in protecting sensitive data like passwords, and securing communications like emails.
+
+***
+
+### Juan's Definitions:
