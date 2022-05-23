@@ -79,7 +79,7 @@ When developing security controls for an application or system, care should be t
 
 **1. General security terms:**
 
-Security
+**Security**
 According to “Cambridge Dictionary” (n.d.), Security is the “Protection of a person, building, organization, or a country against threats such as crime or attacks by foreign countries.”
 For computer security, Pfleeger et al. (2015), claims that, “Computer security is the protection of the items you value, called the assets of a computer or computer system. There are many types of assets, involving hardware, software, data, people, processes, or combinations of these.”
 
@@ -89,20 +89,20 @@ Pfleeger, S. L, Pfleefer, C. P, Margulies, J. (2015). *Security in Computing*. O
 
 **2. Security aims:**
 
-Integrity
+**Integrity**
 Integrity of data is to preserve the integrity of data or system by making sure that it is precise, correct, consistent and unmodified or changed only by authorized people and authorized processes. This also includes detecting errors and correction of data. It involves making data that is correct that can be trusted and data that hasn’t been altered.
 
 **3. Security principles:**
 
-Minimize Attack Surfaces
+**Minimize Attack Surfaces**
 Minimizing the attack surface means to reduce the attack surface areas in an application. Where an attacker has more interaction with an application will make it easier to search for a vulnerability. For example having too many inputs in an application is risky and would require more security.  Getting rid of unused ports or an input type that is not needed in an application helps to eliminate the attack surface area of an application.
 
 **4. Security mechanisms:**
 
-Authentication mechanism
+**Authentication mechanism**
 Authentication is to verify the identity of a user or system and if they cannot verify who they say they are then they are imposters. Authentication mechanisms are ways to authenticate the user with a challenge, such as user name and password. There are also several other ways to authenticate the user with multi-factor authentication where the user provides more than one type of credential to get access to the protected asset.
 
 **5. Security mechanisms:**
 
-Authorization mechanism
+**Authorization mechanism**
 A security mechanism used to control user access levels to a protected systems resources, like files, services, data and application features. While the user is authorized, a system will confirm an authenticated user’s access and will either refuse or allow access to the protected resource.
