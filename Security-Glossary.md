@@ -65,6 +65,8 @@ For an information security system to work, it must know who is allowed to see a
 
 An individual should be assigned the minimum privileges needed to carry out the individuals responsibilities. If a person’s responsibilities change, so will its privileges.
 
+_Comment by Dwain Aiolupotea: No one person should have access to everything. For example, a security guard of a bank, do they need to have access to the bank vault as well? Most likely they will only need access around the bank vault. The bank manager should have access to the bank vault and if the security guard needs access then they would need to ask the bank manager. This makes an attack on the bank much harder as they will have to manipulate both security guard and the manager in order to get access to the bank vault. Don't give attackers the keys to the kingdom by giving them access to everything._
+
 **3) Defence in Depth** (Security Principle)
 
 This principle can be seen usually as a multi-layered defence approach utilizing multiple forms of defence and authentication. This helps ensure that if one mechanism fails, another can step in immediately to help thwart of an attack.
