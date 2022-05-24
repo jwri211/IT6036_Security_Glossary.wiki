@@ -129,6 +129,8 @@ A security mechanism used to control user access levels to a protected systems r
 
 This principle means that you do not give trust to third party services. These are outside your control, and the quality, motivations, values and practices are unknown. Data that is handled by third party software should be checked for validity, and access of those apps to your system should be as limited as possible.
 
+_Dwain Aiolupotea comment: For example if you worked for a bank, you wouldn't give all the bank money to an  armoured truck driver. You would first verify the armoured truck and to check that it wasn't a fake or hijacked by bank robbers. Never trust third party services._
+
 **Separation of Duties:** (Security Principle)
 
 By compartmentalizing different areas of security vulnerability, a failure in one area does not mean any others are compromised. Instead of one group being responsible for everything, separate groups overseeing security in different parts of an app adds extra layers of protection
