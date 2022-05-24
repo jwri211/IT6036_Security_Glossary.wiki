@@ -89,7 +89,7 @@ When developing security controls for an application or system, care should be t
 ***
 
 
-### Dwain Aiolupotea's Security definitions
+### Dwain's Definitions
 
 **1. General security terms:**
 
