@@ -26,7 +26,9 @@ There are 2 types of access control: Physical and Logical. Physical access contr
 2)Security Aims and Principals:
 
 Confidentiality:  
-This security principle states that only the intended sender and receiver should have access to messages. If any other users gain access to those messages, the confidentiality will be compromised. In other words, confidentiality determines the secrecy of the information asset. When it comes to confidentiality, managers determine the level of access in terms of how and where the data and information can be accessed. An example includes keeping usernames and passwords protected from possible attackers that try to breach confidentiality. 
+This security principle states that only the intended sender and receiver should have access to messages. If any other users gain access to those messages, the confidentiality will be compromised. In other words, confidentiality determines the secrecy of the information asset. When it comes to confidentiality, managers determine the level of access in terms of how and where the data and information can be accessed. An example includes keeping usernames and passwords protected from possible attackers that try to breach confidentiality.
+
+_An example of confidentiality would be when you log in to a online banking application, you would be asked for a username and password. Sometimes you would need to have an input code that is sent to you which is a two-factor authentication process. Comment by Dwain Aiolupotea_ 
 
 3)Security Mechanisms:
 
@@ -65,7 +67,7 @@ For an information security system to work, it must know who is allowed to see a
 
 An individual should be assigned the minimum privileges needed to carry out the individuals responsibilities. If a person’s responsibilities change, so will its privileges.
 
-_Comment by Dwain Aiolupotea: No one person should have access to everything. For example, a security guard of a bank, do they need to have access to the bank vault as well? Most likely they will only need access around the bank vault. The bank manager should have access to the bank vault and if the security guard needs access then they would need to ask the bank manager. This makes an attack on the bank much harder as they will have to manipulate both security guard and the manager in order to get access to the bank vault. Don't give attackers the keys to the kingdom by giving them access to everything._
+_No one person should have access to everything. For example, a security guard of a bank, do they need to have access to the bank vault as well? Most likely they will only need access around the bank vault. The bank manager should have access to the bank vault and if the security guard needs access then they would need to ask the bank manager. This makes an attack on the bank much harder as they will have to manipulate both security guard and the manager in order to get access to the bank vault. Don't give attackers the keys to the kingdom by giving them access to everything. Comment by Dwain Aiolupotea._
 
 **3) Defence in Depth** (Security Principle)
 
@@ -129,7 +131,7 @@ A security mechanism used to control user access levels to a protected systems r
 
 This principle means that you do not give trust to third party services. These are outside your control, and the quality, motivations, values and practices are unknown. Data that is handled by third party software should be checked for validity, and access of those apps to your system should be as limited as possible.
 
-_Dwain Aiolupotea comment: For example if you worked for a bank, you wouldn't give all the bank money to an  armoured truck driver. You would first verify the armoured truck and to check that it wasn't a fake or hijacked by bank robbers. Never trust third party services._
+_For example if you worked for a bank, you wouldn't give all the bank money to an  armoured truck driver. You would first verify the armoured truck and to check that it wasn't a fake or hijacked by bank robbers. Never trust third party services. Comment by Dwain Aiolupotea:_
 
 **Separation of Duties:** (Security Principle)
 
