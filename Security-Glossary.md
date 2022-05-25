@@ -61,6 +61,8 @@ The accountability of a system is its ability to hold an end client accountable 
 
 It can also be seen as the aim and ability in which a company or program can demonstrate that the handling of the personal data in which they have obtained, is used and held in accordance with relevant laws.
 
+_"This comes in handy with investigations as logged events can prove valuable information when incidents occur. Information is already accurately logged in the system."_  **-Leone Krauze**
+
 **2) Least Privilege** (Security Principle)
 
 An individual client, or user, should only have the ability to access information relevant to their use case.
@@ -82,6 +84,8 @@ This is often referred to as the “castle approach” because it mirrors the la
 This principle is all about the handling of system exemptions and failures. When a system fails, it should do so securely. The confidentiality and integrity of a system should remain, even through availability has been lost. An attacker must not be able to access privileged objects during a failure that are normally inaccessible.
 
 A system that reveals certain information about a failure can potentially provide an attacker with the information needed to create an attack.
+
+
 
 **5) Keep security simple** (Security Principle)
 
@@ -135,25 +139,31 @@ A security mechanism used to control user access levels to a protected systems r
 
 This principle means that you do not give trust to third party services. These are outside your control, and the quality, motivations, values and practices are unknown. Data that is handled by third party software should be checked for validity, and access of those apps to your system should be as limited as possible.
 
-_For example if you worked for a bank, you wouldn't give all the bank money to an  armoured truck driver. You would first verify the armoured truck and to check that it wasn't a fake or hijacked by bank robbers. Never trust third party services. Comment by Dwain Aiolupotea:_
+_For example if you worked for a bank, you wouldn't give all the bank money to an  armored truck driver. You would first verify the armored truck and to check that it wasn't a fake or hijacked by bank robbers. Never trust third party services. Comment by Dwain Aiolupotea:_
 
 **Separation of Duties:** (Security Principle)
 
 By compartmentalizing different areas of security vulnerability, a failure in one area does not mean any others are compromised. Instead of one group being responsible for everything, separate groups overseeing security in different parts of an app adds extra layers of protection
 
+_"This maximizes the security of a system. If one problem can create another problem within your system, a single problem could lead to the downfall of your system/ application."_  **-Leone Krauze**
+
 **Avoid Security by Obscurity:** (Security Principle)
 
 Obscurity is the idea that a threat actor would not know how to access your application because the way to do so is hidden away somehow. It is a way to avoid low threat security issues but is not a reliable security principle.
+
+_"This minimizes risks for all parties involved including data subjects not just your organization."_  **-Leone Krauze**
 
 **Error Handling:** (Security Mechanism)
 
 Errors in an application should be expected and handled in a manner that does not compromise any data security. When an error does happen, the code should not show any private information, or disclose anything that may expose a vulnerability.
 
+_"This protects the rights of all data subjects first handedly."_  **-Leone Krauze**
+
 **Encryption:** (Security Mechanism)
 
 This is the technique of changing data temporarily into a format that cannot be read by an outside party. Decryption is the method of turning encrypted data back into its original state. Encryption is a powerful tool in protecting sensitive data like passwords, and securing communications like emails.
 
-_"As a connection between a website and a browser is established, the messages and data sent and received can travel vast physical distances and pass through many machines on the way. Encryption is intended to prevent anyone between the sender and reciever from accessing the data being sent."_  -**Brayden Dawson**
+_"As a connection between a website and a browser is established, the messages and data sent and received can travel vast physical distances and pass through many machines on the way. Encryption is intended to prevent anyone between the sender and receiver from accessing the data being sent."_  -**Brayden Dawson**
 
 ***
 
