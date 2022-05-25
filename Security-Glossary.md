@@ -35,6 +35,8 @@ _An example of confidentiality would be when you log in to a online banking appl
 Notarization:  
 This security mechanism involves the use of a trusted third party in communication. This makes them act as a mediator between the sender user and the receiver user. This reduces any chance of conflict between the sender and the receiver. The mediator does keep a record of all the information exchanged between the sender and the receiver for any deniability from the sender or receiver. 
 
+_"A digital certificate can be used to confirm the identity of a particular Notary. With this technology combined with encryption, you can make important documents tamper-proof."_  **-Brayden Dawson**
+
 4)General security term:
 
 Vulnerability:
@@ -111,6 +113,8 @@ Integrity of data is to preserve the integrity of data or system by making sure 
 **Minimize Attack Surfaces**
 Minimizing the attack surface means to reduce the attack surface areas in an application. Where an attacker has more interaction with an application will make it easier to search for a vulnerability. For example having too many inputs in an application is risky and would require more security.  Getting rid of unused ports or an input type that is not needed in an application helps to eliminate the attack surface area of an application.
 
+_"One of the most impactful ways to reduce an attack surface is by eliminating unnecessary complexity. Complexity is often the result of poor policy management or incomplete information during creation."_  **-Brayden Dawson**
+
 **4. Security mechanisms:**
 
 **Authentication mechanism**
@@ -148,6 +152,8 @@ Errors in an application should be expected and handled in a manner that does no
 **Encryption:** (Security Mechanism)
 
 This is the technique of changing data temporarily into a format that cannot be read by an outside party. Decryption is the method of turning encrypted data back into its original state. Encryption is a powerful tool in protecting sensitive data like passwords, and securing communications like emails.
+
+_"As a connection between a website and a browser is established, the messages and data sent and received can travel vast physical distances and pass through many machines on the way. Encryption is intended to prevent anyone between the sender and reciever from accessing the data being sent."_  -**Brayden Dawson**
 
 ***
 
