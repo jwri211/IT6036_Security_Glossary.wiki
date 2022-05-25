@@ -23,6 +23,8 @@ Access control is a very important component of data security. Access control de
 
 There are 2 types of access control: Physical and Logical. Physical access control limits access to campuses, different buildings, and different rooms. Logical access control limits connections to computer networks, system files and data.     – Information from Tech Target.
 
+_An example of access control is any scenario where a company gives a third party contractor access to their network to carry out their work. In 2014 American retailer Target was the the subject of a massive data breach that exploited the fact that an air conditioning company they contracted with was given more network access than they needed to just maintain the air conditioning units. - **John W**_
+
 2)Security Aims and Principals:
 
 Confidentiality:  
@@ -42,6 +44,7 @@ _"A digital certificate can be used to confirm the identity of a particular Nota
 Vulnerability:
 In technical terms vulnerability is the susceptibility of a system to attack. This means that vulnerability can be measured as how hard it would be for someone to hack into your system. If your system security is weak, it causes a weakness in your computer and data as it can be exploited by an attacker.  For example, if you do not have the right security and anti-malware apps and you click on link from a compromised website or you might download an infected file. 
 
+_Vulnerabilities are not just technical - human factor accounts for an enormous amount of security issues because hackers will use social engineering to gain access to a system. They may impersonate, deceive and trick people into unwittingly helping them! To counter this, training staff on security threats is a must. In fact, the [GDPR](https://advisera.com/eugdpracademy/gdpr/data-protection-by-design-and-by-default/) makes it a requirement for employees working with sensitive data to be aware of the risks. **- John W**_
 
 
 5)General security term:
@@ -85,7 +88,7 @@ This principle is all about the handling of system exemptions and failures. When
 
 A system that reveals certain information about a failure can potentially provide an attacker with the information needed to create an attack.
 
-
+_For example, when an attacker is trying to use a login page to gain access to a system, the errors that are returned with false log in attempts should not give the attacker any more information than they already have. **- John W**_
 
 **5) Keep security simple** (Security Principle)
 
