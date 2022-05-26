@@ -114,6 +114,7 @@ Pfleeger, S. L, Pfleefer, C. P, Margulies, J. (2015). *Security in Computing*. O
 
 **Integrity**
 Integrity of data is to preserve the integrity of data or system by making sure that it is precise, correct, consistent and unmodified or changed only by authorized people and authorized processes. This also includes detecting errors and correction of data. It involves making data that is correct that can be trusted and data that hasn’t been altered.
+_"An good example of this could be a version control platform like GitHub, where only specific users working on a project can access and apply those changes, letting everyone else know what and when something was changed or updated."_  **-Juanmi**
 
 **3. Security principles:**
 
@@ -126,12 +127,13 @@ _"One of the most impactful ways to reduce an attack surface is by eliminating u
 
 **Authentication mechanism**
 Authentication is to verify the identity of a user or system and if they cannot verify who they say they are then they are imposters. Authentication mechanisms are ways to authenticate the user with a challenge, such as user name and password. There are also several other ways to authenticate the user with multi-factor authentication where the user provides more than one type of credential to get access to the protected asset.
+_"I consider the Multi-factor authentication plays a big role here, as that is the last step hackers need in order to retrieve a code sent to the victim´s personal email or mobile Phone number."_  **-Juanmi Brocca**
 
 **5. Security mechanisms:**
 
 **Authorization mechanism**
 A security mechanism used to control user access levels to a protected systems resources, like files, services, data and application features. While the user is authorized, a system will confirm an authenticated user’s access and will either refuse or allow access to the protected resource.
-
+_"An example could also be restricting the access to PCs with USB drives, that could copy and paste data into it_  **-Juanmi Brocca**
 
 ***
 
@@ -171,3 +173,22 @@ _"As a connection between a website and a browser is established, the messages a
 ***
 
 ### Juan's Definitions:
+
+Logging:
+A security log keeps a digital record of all your server activity and can provide an IT security admin a centralized view to better log and track who has made what changes, as well as if there are any issues with the data. GitHub is a perfect example of this.
+Another example could be any activity in your environment, from emails to logins to firewall updates, is considered a security event. All of these events are (or should be), logged in order to keep tabs on everything that is happening your technology landscape.
+
+Availability (Security Aim):
+Data availability means that information is accessible to authorized users. It provides an assurance that your system and data can be accessed by authenticated users whenever they’re needed. Similar to confidentiality and integrity, availability also holds great value.
+Availability is typically associated with reliability and system uptime, which can be impacted by non-malicious issues like hardware failures, unscheduled software downtime, and human error, or malicious issues like cyberattacks and insider threats.
+
+Authentication:
+In security, authentication is the process of verifying whether someone (or something) is, in fact, who (or what) it is declared to be. 
+Whether you are logging into your computer system at the office, checking your account balance on your bank website, or visiting your favorite social media feeds, the process of authentication helps these sites determine that you are the correct person trying to gain access.
+
+Data Validation:
+This refers to the process of ensuring the accuracy and quality of data. It is implemented by building several checks into a system or report to ensure the logical consistency of input and stored data.
+In automated systems, data is entered with minimal or no human supervision. Therefore, it is necessary to ensure that the data that enters the system is correct and meets the desired quality standards.
+
+Session Management:
+Is the process of securing multiple requests to a service from the same user or entity. In many cases, a session is initialized by authenticating a user or entity with factors such as a password. Once the user is authenticated, subsequent requests authenticate the session as opposed to the user themselves.
