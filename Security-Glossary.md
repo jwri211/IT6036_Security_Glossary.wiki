@@ -114,7 +114,7 @@ Pfleeger, S. L, Pfleefer, C. P, Margulies, J. (2015). *Security in Computing*. O
 
 **Integrity**
 Integrity of data is to preserve the integrity of data or system by making sure that it is precise, correct, consistent and unmodified or changed only by authorized people and authorized processes. This also includes detecting errors and correction of data. It involves making data that is correct that can be trusted and data that hasn’t been altered.
-_"An good example of this could be a version control platform like GitHub, where only specific users working on a project can access and apply those changes, letting everyone else know what and when something was changed or updated."_  **-Juanmi**
+_"An good example of this could be a version control platform like GitHub, where only specific users working on a project can access and apply those changes, letting everyone else know what and when something was changed or updated."_  **-Juanmi Brocca**
 
 **3. Security principles:**
 
